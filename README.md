@@ -15,7 +15,10 @@ I design and build web systems from the data model through production. I focus o
 ## Products
 
 - [ForensicSpot][forensicspot] — A forensic science reference platform with searchable lessons, a glossary, and community Q&A.
-- [Sentinel Campus][sentinel] — A Go and TypeScript console for campus gate operations, camera feeds, and incident review, with a public simulator.
+- **ARIP** — An agricultural lending platform for credit decisions, risk forecasting, and loan servicing.
+- **Trust-First Babysitting Platform** — A Flutter marketplace for caregiver verification, live session tracking, and payments.
+- **Eviqra** — A prototype for guided shop-theft reporting and operator review.
+- **Kontentify** — A multi-tenant headless CMS designed for edge delivery.
 
 ## GitHub activity
 
@@ -23,4 +26,3 @@ I design and build web systems from the data model through production. I focus o
 
 [activity]: https://github.com/sooruu?tab=overview&from=2026-01-01&to=2026-12-03#year-link-2026
 [forensicspot]: https://forensicspot.com/
-[sentinel]: https://github.com/sooruu/Sentinel-Campus
