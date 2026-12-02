@@ -1,38 +1,26 @@
+![Isometric illustration of connected services, layered application components, and an enclosed data module](assets/system-architecture.webp)
+
 # Sourabh Yadav
 
-**Full-stack developer and product designer** · Gandhinagar, India
+**Software architecture · System design · Application security**
 
-I design and build web products end to end, from the data model and interface to the systems that keep them running.
+I design and build web systems from the data model through production. I focus on how services fit together, where access decisions are enforced, and how systems behave under load.
 
-> **2,886 GitHub contributions across 166 active days** from January 1 to December 3, 2026, including activity in private repositories. [View contribution history →][activity]
+## Engineering focus
 
-## Selected work
+- **Software architecture** — Data modeling, service boundaries, and decisions about what belongs in the database, application, or edge.
+- **System design** — Search and publishing workflows, caching and revalidation, and the infrastructure that runs them.
+- **Application security** — Authorization, row-level access policies, and hardening production applications.
 
-### ForensicSpot
+## Products
 
-A live forensic science reference and learning platform with 7,700+ glossary entries, structured lessons, a journal, and community Q&A.
+- [ForensicSpot][forensicspot] — A forensic science reference platform with searchable lessons, a glossary, and community Q&A.
+- [Sentinel Campus][sentinel] — A Go and TypeScript console for campus gate operations, camera feeds, and incident review, with a public simulator.
 
-I work across the product, from editorial tooling and search to database access policies and edge caching.
+## GitHub activity
 
-[Explore the platform →][forensicspot] · [Browse the glossary →][glossary]
-
-### Sentinel Campus
-
-A campus gate operations console that brings camera feeds, vehicle access decisions, and incident review into a single workspace.
-
-The public demo includes a simulator for rehearsing gate workflows. The console uses Go and TypeScript.
-
-[Explore the demo code →][sentinel]
-
-## How I work
-
-- **Data and access.** I model the data and define who can read or change it before building the interface.
-- **Operator and reader workflows.** I design around the task at hand, whether it’s finding a forensic term or reviewing a gate alert.
-- **Performance in production.** I measure page and query latency, then tune caching and revalidation around how the product is used.
-
-**Tools I use** · TypeScript, React, Next.js, Go, PostgreSQL, Supabase, Cloudflare, and Vercel
+**2,886 contributions across 166 active days** from January 1 through December 3, 2026, including activity in private repositories. [View contribution history][activity]
 
 [activity]: https://github.com/sooruu?tab=overview&from=2026-01-01&to=2026-12-03#year-link-2026
 [forensicspot]: https://forensicspot.com/
-[glossary]: https://forensicspot.com/glossary
 [sentinel]: https://github.com/sooruu/Sentinel-Campus
