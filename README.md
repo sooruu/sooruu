@@ -1,102 +1,38 @@
-<div align="center">
+# Sourabh Yadav
 
-# Hi, I'm Sourabh 👋
+**Full-stack developer and product designer** · Gandhinagar, India
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&pause=900&color=3FCF8E&center=true&vCenter=true&width=580&lines=System+architect+%26+designer;I+ship+the+schema+and+the+pixels;Clean%2C+fast%2C+production+web;Vibe+coder%2C+and+proud+of+it." alt="roles" />
-</a>
+I design and build web products end to end, from the data model and interface to the systems that keep them running.
 
-<p>
-  <a href="https://sourabhyadav.com">
-    <img src="https://img.shields.io/badge/Portfolio-sourabhyadav.com-3FCF8E?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0d1117" alt="Portfolio" />
-  </a>
-  <a href="https://instagram.com/sooourabh_">
-    <img src="https://img.shields.io/badge/@sooourabh__-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0d1117" alt="Instagram" />
-  </a>
-  <img src="https://img.shields.io/badge/Gandhinagar,_Gujarat-0d1117?style=for-the-badge&logo=googlemaps&logoColor=3FCF8E" alt="Location" />
-</p>
+> **2,886 GitHub contributions across 166 active days** from January 1 to December 3, 2026, including activity in private repositories. [View contribution history →][activity]
 
-<i>I design and build production web platforms end to end — architecture, data model, performance, and the last pixel.</i>
+## Selected work
 
-</div>
+### ForensicSpot
 
----
+A live forensic science reference and learning platform with 7,700+ glossary entries, structured lessons, a journal, and community Q&A.
 
-### 🏗️ How I build
+I work across the product, from editorial tooling and search to database access policies and edge caching.
 
-- **Schema first.** The database and its RLS policies are the source of truth — not the UI, not the API.
-- **Cache like the bill depends on it.** ISR, on-demand revalidation, and edge middleware keep pages instant and infra cheap.
-- **Performance is a feature.** Core Web Vitals and query latency are measured and budgeted, never guessed.
-- **One pair of hands.** I own the architecture *and* the design — fewer handoffs, tighter results.
-- **Vibe coder, and proud of it.** I lean on the tools, keep the judgment, and ship.
+[Explore the platform →][forensicspot] · [Browse the glossary →][glossary]
 
-### 🗺️ A system I run in production
+### Sentinel Campus
 
-```mermaid
-flowchart LR
-    U(["Visitors"]) --> CDN["Cloudflare CDN"]
-    CDN --> APP["Next.js App Router<br/>RSC · ISR · edge middleware"]
-    APP -->|"RLS-guarded"| DB[("Postgres · Supabase")]
-    APP --> AUTH["Supabase Auth"]
-    APP --> R2[("Cloudflare R2<br/>assets · documents")]
-    APP --> SRCH["Search<br/>Postgres FTS · Pagefind"]
-    WK["Cloud Run worker<br/>document pipeline"] --> R2
-    WK --> DB
-```
+A campus gate operations console that brings camera feeds, vehicle access decisions, and incident review into a single workspace.
 
-<sub>A real, running stack: edge-cached pages, row-level-secured data, object storage, and a scale-to-zero worker for heavy jobs.</sub>
+The public demo includes a simulator for rehearsing gate workflows. The console uses Go and TypeScript.
 
-### 🧰 Stack
+[Explore the demo code →][sentinel]
 
-<p>
-  <b>Languages</b><br/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-</p>
-<p>
-  <b>Frontend</b><br/>
-  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-</p>
-<p>
-  <b>Backend &amp; data</b><br/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-</p>
-<p>
-  <b>Infra &amp; delivery</b><br/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-</p>
+## How I work
 
-### 🛠️ What I build
+- **Data and access.** I model the data and define who can read or change it before building the interface.
+- **Operator and reader workflows.** I design around the task at hand, whether it’s finding a forensic term or reviewing a gate alert.
+- **Performance in production.** I measure page and query latency, then tune caching and revalidation around how the product is used.
 
-Whatever the problem actually needs — **web apps, mobile apps, APIs, real-time systems,**
-and the infrastructure beneath them. I work the full line: data model and backend
-services, frontend, and the deployment pipeline that ships it. New stack, new domain, no
-problem — the fundamentals carry over.
+**Tools I use** · TypeScript, React, Next.js, Go, PostgreSQL, Supabase, Cloudflare, and Vercel
 
-**Flagship right now —** a **forensic-science journal, community, and library**: a layered
-platform (content · community · library · authority) built to scale to a million readers,
-end to end from RLS schema and editorial tooling to search and edge performance.
-
-> 🔭 **Currently:** pushing the platform's edge performance and SEO authority toward its first big traffic milestone.
-
-### 📈 Activity
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=sooruu&theme=dark&hide_border=true&background=0d1117&stroke=3FCF8E&ring=3FCF8E&fire=3FCF8E&currStreakLabel=3FCF8E&sideLabels=9f9f9f&dates=6b6b6b&currStreakNum=ffffff&sideNums=ffffff" alt="contribution streak" />
-</div>
-
----
-
-<div align="center">
-  <sub>Most of my work lives in private repos — the graph is quieter than the keyboard.</sub>
-  <br/><br/>
-  <img src="https://komarev.com/ghpvc/?username=sooruu&style=flat-square&color=3FCF8E&label=Profile+views" alt="profile views" />
-</div>
+[activity]: https://github.com/sooruu?tab=overview&from=2026-01-01&to=2026-12-03#year-link-2026
+[forensicspot]: https://forensicspot.com/
+[glossary]: https://forensicspot.com/glossary
+[sentinel]: https://github.com/sooruu/Sentinel-Campus
